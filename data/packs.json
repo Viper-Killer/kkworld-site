@@ -88,10 +88,15 @@
       "title": "All the Mods 10",
       "tag": "NeoForge 1.21.1",
       "mods": 497,
-      "sizeMb": 1644,
-      "version": 2,
+      "sizeMb": 1664,
+      "version": 3,
       "cover": "assets/all-the-mods-10-atm10-all-the-mods-10-8-6.jpg",
       "news": [
+        {
+          "date": "02.12.2026",
+          "version": 3,
+          "text": "Предварительно сгенерированы конфиги Infinite Dimensions (invocation.lock), чтобы при первом входе в мир не перегружать память."
+        },
         {
           "date": "02.12.2026",
           "version": 1,
