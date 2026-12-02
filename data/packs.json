@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "packs": [
     {
       "slug": "all-the-mods-9-atm9-all-the-mods-9-1-1-1",
@@ -82,6 +82,22 @@
       "version": 1,
       "cover": "assets/journey-to-dawn.jpg",
       "news": []
+    },
+    {
+      "slug": "all-the-mods-10-atm10-all-the-mods-10-8-6",
+      "title": "All the Mods 10",
+      "tag": "NeoForge 1.21.1",
+      "mods": 497,
+      "sizeMb": 1644,
+      "version": 1,
+      "cover": "",
+      "news": [
+        {
+          "date": "02.12.2026",
+          "version": 1,
+          "text": "Обновление сборки до ATM10 8.6 (NeoForge 21.1.266). Сохранены добавленные моды: Infinite Dimensions, Rick's Stuff, WorldEdit и ATM10 Fixes."
+        }
+      ]
     }
   ]
 }
